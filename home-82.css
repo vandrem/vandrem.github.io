@@ -1,0 +1,33 @@
+/* 8.2 — Home visual system. Independent of legacy internal page layouts. */
+.home .hero{margin-top:0;padding:0;background:linear-gradient(115deg,#f8fbfd,#e9f4fa 75%,#e2f0f6);overflow:hidden}
+.home .hero-main{width:min(1380px,calc(100% - 64px));margin:0 auto;padding:36px 0 28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:center;gap:34px;min-height:0;isolation:auto}
+.home .hero-main::before,.home .hero-main::after,.home .hero-photo::before,.home .hero-photo::after{display:none}
+.home .hero-copy{display:block;max-width:none;min-width:0;padding:8px 0;z-index:auto}
+.home .hero h1{font-size:clamp(34px,3.55vw,53px);line-height:1.09;letter-spacing:-.045em;text-wrap:balance}
+.home .hero h1 .accent{display:block;margin-top:3px}
+.home .hero p{font-size:17px;line-height:1.5;max-width:600px;margin-top:18px}
+.home .hero .slogan{font-size:15px!important;line-height:1.5;color:#28516a!important}
+.home .hero-copy .actions{display:flex;flex-wrap:wrap;margin:24px 0 0;gap:12px}
+.home .hero-photo{position:relative;inset:auto;min-height:0;width:100%;height:auto;margin:0;aspect-ratio:3/2;overflow:hidden;background:#dcebf3;border-radius:18px;box-shadow:0 14px 34px #133e5c20;border:1px solid #ffffff;z-index:auto}
+.home .hero-photo img{display:block;position:static;width:100%;height:100%;object-fit:contain;object-position:center}
+.home .hero>.wrap{width:min(1380px,calc(100% - 64px))}
+.home .hero>.wrap .metrics{margin:0 auto 28px;width:100%;padding:18px 8px;box-shadow:0 6px 22px #173b5410;border-radius:16px}
+.home .metric,.home .compet{--icon-accent:#008e8b;--icon-bg:#e6f6f5}
+.home .metric:nth-child(1),.home .compet:nth-child(6){--icon-accent:#137cdb;--icon-bg:#e9f3fc}
+.home .metric:nth-child(2),.home .compet:nth-child(4){--icon-accent:#c87813;--icon-bg:#fff3df}
+.home .metric:nth-child(3),.home .compet:nth-child(3){--icon-accent:#008e8b;--icon-bg:#e6f6f5}
+.home .metric:nth-child(4),.home .compet:nth-child(2){--icon-accent:#8052bf;--icon-bg:#f1ebfa}
+.home .compet:nth-child(5){--icon-accent:#288d4e;--icon-bg:#e8f6ed}
+.home .compet:nth-child(1){--icon-accent:#0d83c0;--icon-bg:#e9f3fc}
+.home .metric svg,.home .compet svg{box-sizing:border-box;width:44px;height:44px;padding:9px;color:#195575;background:var(--icon-bg);border-radius:10px;flex-shrink:0;margin:0}
+.home .metric svg .icon-accent,.home .compet svg .icon-accent{stroke:var(--icon-accent);stroke-width:1.9}
+.home .compet{border-top:1px solid #c8dce6!important;padding:19px 0 23px}
+.home .compet svg{margin-bottom:12px}
+.home .metric strong{font-size:clamp(19px,1.65vw,25px);overflow-wrap:normal}
+.home .metric span{font-size:14px}
+.home .metric{align-items:flex-start;gap:12px}
+@media(max-width:1100px){.home .hero-main{gap:24px}.home .metric svg{width:36px;height:36px;padding:7px}.home .metric{gap:9px}.home .hero h1{font-size:clamp(32px,3.8vw,43px)}}
+@media(max-width:920px){.home .hero-main,.home .hero>.wrap{width:calc(100% - 40px)}.home .hero-main{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;padding-top:26px}.home .hero h1{font-size:clamp(29px,4vw,38px)}.home .hero p{font-size:16px}.home .hero-copy .actions{gap:8px}.home .hero .slogan br{display:none}}
+@media(max-width:700px){.home .hero-main{display:flex;flex-direction:column;align-items:stretch;gap:0;width:calc(100% - 32px);padding:0 0 17px}.home .hero>.wrap{width:calc(100% - 32px)}.home .hero-copy{display:contents}.home .hero-copy .pills{padding-top:22px}.home .hero h1{font-size:clamp(29px,7.8vw,38px);text-wrap:initial}.home .hero p{margin-top:13px;font-size:16px}.home .hero-copy .slogan{margin-bottom:19px}.home .hero-photo{order:1;border-radius:12px}.home .hero-copy .actions{display:grid;grid-template-columns:1fr 1fr;order:2;margin:15px 0 0;gap:9px}.home .hero-copy .actions .btn{padding:10px 8px}.home .hero>.wrap .metrics{padding:7px 4px;margin:0 auto 18px}.home .metric{display:flex;gap:8px}.home .metric strong{font-size:17px}.home .metric span{font-size:12px}.home .metric svg{width:32px;height:32px;padding:6px}.home .compet svg{width:40px;height:40px;padding:8px}}
+@media(max-width:350px){.home .metric{display:block}.home .metric svg{margin-bottom:5px}.home .hero-copy .pills .pill{font-size:12px}.home .hero-copy .actions .btn{font-size:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

@@ -1,0 +1,3 @@
+(()=>{const b=document.querySelector('.menu'),n=document.querySelector('.nav');b.addEventListener('click',()=>{const open=n.classList.toggle('open');b.setAttribute('aria-expanded',String(open));b.textContent=open?'×':'☰'});n.addEventListener('click',e=>{if(e.target.matches('a')){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='☰'}});})();
+// Compact secondary sections on phones; main evidence remains open.
+(()=>{if(!document.body.classList.contains('home'))return;const media=matchMedia('(max-width:600px)');const sync=()=>document.querySelectorAll('.skills-details,.other-apps').forEach(el=>{el.open=!media.matches});sync();media.addEventListener('change',sync)})();
